@@ -1,0 +1,30 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ]
+        },
+        {
+            "name": "MinGW_64",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:\\Users\\Letic\\Desktop\\min\\mingw64",
+                "C:\\Users\\Letic\\Desktop\\SDL3-3.4.22\\include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:\\Users\\Letic\\Desktop\\min\\mingw64\\bin\\gcc.exe"
+        }
+    ],
+    "version": 4
+}
