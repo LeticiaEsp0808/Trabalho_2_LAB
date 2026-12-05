@@ -61,7 +61,7 @@ void inserirFim(Deque* d, int valor) {
     No* novo = (No*)malloc(sizeof(No));
     novo->valor = valor;
     novo->x = 650.0f;
-    novo->y = 80.0f; // Nasce no topo direito para deslizar até a fila
+    novo->y = 80.0f; //animação se movendo para baixo
 
     if (d->tamanho == 0) {
         novo->prox = novo;
@@ -181,7 +181,7 @@ int main(int argc, char* argv[]) {
             float yIni = d.inicio->y;
             float xFim = d.fim->x + 30;
             float yFim = d.fim->y;
-
+            //criaçao linha amarela que completa o ciclo
             SDL_RenderLine(tela, xFim, yFim, xFim, yFim - 50); 
             SDL_RenderLine(tela, xFim, yFim - 50, xIni, yIni - 50);
             SDL_RenderLine(tela, xIni, yIni - 50, xIni, yIni);
